@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c07035322ec44988f86d398d2fe40ad, type: 3}
+  m_Name: Get Back In Fight_AbilityConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Entity.Ability.AbilityConfig
+  _changeNameAsset: 0
+  <Icon>k__BackingField: {fileID: 6442997753742497669, guid: e3140d73c2870f343a9875aa3c24c22a, type: 3}
+  <Name>k__BackingField: Get Back In Fight
+  _allowedModificationTypes: 24

@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c07035322ec44988f86d398d2fe40ad, type: 3}
+  m_Name: Offhand Shot_AbilityConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Entity.Ability.AbilityConfig
+  _changeNameAsset: 0
+  <Icon>k__BackingField: {fileID: 167452722586046272, guid: 4100123f51c63fd4394e09e0982eb3bb, type: 3}
+  <Name>k__BackingField: Offhand Shot
+  _allowedModificationTypes: 0

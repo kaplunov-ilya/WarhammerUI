@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dda25a8f9f094c549e036fbbeb39921b, type: 3}
+  m_Name: Threxian Korr_CharacterConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Entity.Characters.CharacterConfig
+  _changeNameAsset: 0
+  <Icon>k__BackingField: {fileID: -8650813462251287282, guid: d3d224fade88f484491d13e69f4dbf0c, type: 3}
+  <Portrait>k__BackingField: {fileID: -8135424171269117424, guid: e4f061f6395e60347a4f4a31c982aa66, type: 3}
+  <Name>k__BackingField: Threxian Korr
+  <MaxHealth>k__BackingField: 400
+  <MaxArmor>k__BackingField: 10
+  <ModificationConfigs>k__BackingField:
+  - {fileID: 11400000, guid: 7d4453cada4abe240bc570d4bf85ebb5, type: 2}
+  - {fileID: 11400000, guid: cc283edbd7b6fa8428cdf549a06f1c65, type: 2}
+  - {fileID: 11400000, guid: 017021bfdabe2d146863d7d4bf1c9303, type: 2}
+  - {fileID: 11400000, guid: 78967a75cc22519438649bfd0a877c7f, type: 2}
+  - {fileID: 11400000, guid: c8afc3ae465a3154d8d43d0f8a89ae81, type: 2}
+  - {fileID: 11400000, guid: c5616308df7ecf84fba5b6d5acca8a93, type: 2}
+  - {fileID: 11400000, guid: cf4e4d8f8f28fa04da4fa798a7f964f6, type: 2}
+  <AbilityConfigs>k__BackingField:
+  - {fileID: 11400000, guid: 124389f8a8250eb43a50e879f7043033, type: 2}
+  - {fileID: 11400000, guid: 27fcc35887a4fd24082e9e1267ebbfa6, type: 2}
+  - {fileID: 11400000, guid: 1582f62e24a03aa4a80a7a5fc5225d51, type: 2}
+  - {fileID: 11400000, guid: 99a8105914741ee4aa16efcb0b1a2b35, type: 2}
+  - {fileID: 11400000, guid: f122e24b15c35904c8d43a7af75fdd61, type: 2}
+  - {fileID: 11400000, guid: f12e3ef28b2aeb14e8f0e416f2ff6312, type: 2}
+  - {fileID: 11400000, guid: ac1a0aed3f06d8f429831709ccd7e265, type: 2}
+  - {fileID: 11400000, guid: 1bd04e4db2d1c3542a67fb0cab317f83, type: 2}

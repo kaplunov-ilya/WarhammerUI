@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: e6bb73d8f21347d9833021a3f0dec80e, type: 3}
+  m_Name: AbilitiesUIConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Entity.Ability.Modifications.AbilitiesUIConfig
+  _modificationsTypes:
+  - <Type>k__BackingField: 1
+    <Color>k__BackingField: {r: 0.39215687, g: 0.34509805, b: 0.45882353, a: 1}
+    <Icon>k__BackingField: {fileID: 21300000, guid: a33a489aa941dbe4f89f7af3a07ee3d8, type: 3}
+    <NameType>k__BackingField: Psyker
+  - <Type>k__BackingField: 2
+    <Color>k__BackingField: {r: 0.5137255, g: 0.4392157, b: 0.31764707, a: 1}
+    <Icon>k__BackingField: {fileID: 21300000, guid: 1cb871cb9307c5349ad2c36de5bc554d, type: 3}
+    <NameType>k__BackingField: Dot
+  - <Type>k__BackingField: 8
+    <Color>k__BackingField: {r: 0.22745098, g: 0.3019608, b: 0.25490198, a: 1}
+    <Icon>k__BackingField: {fileID: 21300000, guid: fcc8a00e271e05a459c01686b8cd961e, type: 3}
+    <NameType>k__BackingField: Buff
+  - <Type>k__BackingField: 4
+    <Color>k__BackingField: {r: 0.38431373, g: 0.25882354, b: 0.21960784, a: 1}
+    <Icon>k__BackingField: {fileID: 21300000, guid: edf84ebf2e229f44aacad5adc9a15e85, type: 3}
+    <NameType>k__BackingField: Attack
+  - <Type>k__BackingField: 16
+    <Color>k__BackingField: {r: 0.45490196, g: 0.21568628, b: 0.21568628, a: 1}
+    <Icon>k__BackingField: {fileID: 21300000, guid: 984f3addd0d0ae1458d8ba65913d34da, type: 3}
+    <NameType>k__BackingField: DeBuff
+  <DefaultModificationsTypes>k__BackingField:
+    <Type>k__BackingField: 0
+    <Color>k__BackingField: {r: 0, g: 0, b: 0, a: 0}
+    <Icon>k__BackingField: {fileID: 0}
+    <NameType>k__BackingField: Empty

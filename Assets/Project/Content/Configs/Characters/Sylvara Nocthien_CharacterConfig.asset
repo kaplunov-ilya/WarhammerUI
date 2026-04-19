@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: dda25a8f9f094c549e036fbbeb39921b, type: 3}
+  m_Name: Sylvara Nocthien_CharacterConfig
+  m_EditorClassIdentifier: Assembly-CSharp::Entity.Characters.CharacterConfig
+  _changeNameAsset: 0
+  <Icon>k__BackingField: {fileID: 76575744363110628, guid: bc9b52c8772b6a6448b2732a3bd2f222, type: 3}
+  <Portrait>k__BackingField: {fileID: 21300000, guid: 10d0e0fe65cb7094bb7f5f3ab1e45b8c, type: 3}
+  <Name>k__BackingField: Sylvara Nocthien
+  <MaxHealth>k__BackingField: 150
+  <MaxArmor>k__BackingField: 50
+  <ModificationConfigs>k__BackingField:
+  - {fileID: 11400000, guid: b328be8167d0ed94b946354981dff9b8, type: 2}
+  - {fileID: 11400000, guid: 19a0a038e528ff84c8fccc1a1055974c, type: 2}
+  - {fileID: 11400000, guid: 17093d40caadef04e9659fe70ea55b1b, type: 2}
+  - {fileID: 11400000, guid: 7d4453cada4abe240bc570d4bf85ebb5, type: 2}
+  - {fileID: 11400000, guid: cc283edbd7b6fa8428cdf549a06f1c65, type: 2}
+  - {fileID: 11400000, guid: 017021bfdabe2d146863d7d4bf1c9303, type: 2}
+  <AbilityConfigs>k__BackingField:
+  - {fileID: 11400000, guid: ac1a0aed3f06d8f429831709ccd7e265, type: 2}
+  - {fileID: 11400000, guid: 1bd04e4db2d1c3542a67fb0cab317f83, type: 2}
+  - {fileID: 11400000, guid: 71e84f76998d1454b83d2d438c761c3c, type: 2}
+  - {fileID: 11400000, guid: 7cbe3208f8c27fd48a1e8178ce6e9f4c, type: 2}
